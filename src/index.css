@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(159, 61, 61);
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.app {
+  background: rgb(242, 242, 243);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+input {
+  padding: 5px;
+  width: 70%;
+}
+
+button {
+  padding: 5px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
